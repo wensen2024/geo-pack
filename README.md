@@ -5,8 +5,9 @@
 
 生成日期：2026-12-17 · 所有站点事实均来自当日对两站的实际抓取（首页 + robots.txt + llms.txt + sitemap.xml + 首页原始 HTML）。
 
-**在线演示：** https://wensen2024.github.io/geo-pack/ （GitHub Pages 从 `main/docs` 自动发布标签浏览器与演示首页）。
-**一键部署边界：** Pages 仅发布演示内容，不会改写 `www.yingzhiliang.space` 或 `www.wensen.space` 的生产文件；两个域名的部署仍按 `02_GEO执行手册.md` 操作。
+**GitHub Pages 演示地址（开启后）：** https://wensen2024.github.io/geo-pack/。
+首次启用：仓库 `Settings → Pages → Build and deployment`，选择 `Deploy from a branch`，分支选 `main`、目录选 `/docs` 并保存；之后推送 `main` 会自动更新演示页。当前连接无法代替你保存此 Pages 设置。
+Pages 只发布演示内容，不会改写 `www.yingzhiliang.space` 或 `www.wensen.space` 的生产文件；两个域名的部署仍按 `02_GEO执行手册.md` 操作。
 
 ---
 
