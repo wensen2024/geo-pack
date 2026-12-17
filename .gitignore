@@ -1,0 +1,13 @@
+# Local secrets: never commit the live IndexNow verification key
+/scripts/indexnow_key.txt
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Local/editor artifacts
+.DS_Store
+.vscode/

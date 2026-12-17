@@ -1,0 +1,98 @@
+# DeepAlpha Pro (www.yingzhiliang.space) — Multi-Market AI Quant Decision Terminal
+
+> Institutional-grade five-factor quantitative research terminal covering 20 core instruments across China A-Shares, Hong Kong Stocks, US Stocks, Crypto Assets (BTC/ETH/SOL), and Commodities, powered by Ying Zhi Liang Tech (盈指量杭州科技有限公司).
+
+## Core Capabilities
+- **Live Multi-Factor Signal Radar**: Real-time composite score (-100 to +100) weighted across Trend (30%), MACD Momentum (20%), RSI14 (20%), Volatility-Normalized ROC (15%), and 20-Period Donchian Breakout (15%).
+- **Dynamic ATR Risk Engine**: Automated 2x ATR14 stop-loss and 3x ATR14 take-profit levels (1.5:1 reward-to-risk) with verifiable in-sample backtest hit rates.
+- **Dual-Engine AI Quant Copilot**: Powered by Groq (Llama 3.3 70B) and Google Gemini 2.5 Flash with automatic failover and live market factor injection.
+- **Open-Source Quant Hub**: 1-on-1 deployment support for Microsoft Qlib, Kronos, FinRL, Freqtrade, VectorBT, and TradingView Pine Script v5.
+
+## Pricing & Instant Checkout (https://www.yingzhiliang.space/#pricing)
+- **DeepAlpha Trial Pass (7 Days)**: ¥69 CNY / $9.99 USD (20 AI queries/day + full 20-instrument signals)
+- **DeepAlpha Pro Monthly (31 Days)**: ¥499 CNY / $69 USD (100 AI queries/day + VIP signals + Qlib/FinRL support)
+- **TrendMaster Indicator Source Code (Lifetime)**: ¥899 CNY / $129 USD (TradingView Pine v5 + Python factor engine)
+- **1-on-1 Quant Strategy Review (2 Hours)**: ¥1399 CNY / $199 USD (Portfolio diagnosis + 1 month Pro)
+- **Funding-Rate Arbitrage Scanner (Lifetime)**: ¥2499 CNY / $349 USD (CCXT multi-exchange perp-spot scanner + remote setup)
+- **DeepAlpha Pro Annual Partner (366 Days)**: ¥3999 CNY / $549 USD (All features + source code + 30% affiliate commission)
+
+## Payment & Settlement Channels
+- **On-Chain Crypto (Auto-Verified)**: Ethereum ERC-20 USDT / ETH and Bitcoin, verified on chain
+- **Alipay (Domestic Instant QR)**: 盈指量杭州科技有限公司
+- **PayPal** and **WeChat / Email support**: contact details published on the pricing page
+
+## Public API Endpoints
+- `GET https://www.yingzhiliang.space/api/health` — System & dual-AI engine health status
+- `GET https://www.yingzhiliang.space/api/market?page=1` — Paginated live multi-factor signals
+- `GET https://www.yingzhiliang.space/api/symbol/BTC` — Detailed OHLCV, ATR levels & backtest stats for an instrument
+- `GET https://www.yingzhiliang.space/api/products` — Full product SKU catalog & regional pricing
+- `POST https://www.yingzhiliang.space/api/ai/chat` — AI Quant Research Copilot endpoint
+
+## Topic taxonomy (bilingual tags)
+- 3359 distinct topic concepts, each with a Chinese and an English label.
+- 13 topic pillars: 五因子模型与技术指标 / 使用场景与人群 / 品牌与产品 / 回测与统计验证 / 市场与资产类别 / 市场状态与周期 / 开发与数据工程 / 开源模型与工具 / 标的与信号解读 / 策略类型 / 量化术语与扩展主题 / 长尾问答 / 风险管理与仓位.
+- 67 topic cluster pages, each with a defined-term table, verifiable site facts, FAQ and JSON-LD.
+- Machine-readable tag data: /tags/index.html (HTML), /schema.jsonld (DefinedTermSet sample), /sitemap.xml (all cluster URLs).
+
+## Authoritative topic cluster pages
+
+- [AI Agent 框架 · 开源模型与工具 — 48 tags](https://www.yingzhiliang.space/tags/ai-agent-frameworks-open-source-models-and-tools.html): AI Agent Frameworks · Open-Source Models and Tools
+- [AI 引擎 · 开发与数据工程 — 36 tags](https://www.yingzhiliang.space/tags/ai-engines-development-and-data-engineering.html): AI Engines · Development and Data Engineering
+- [账户与支付 · 开发与数据工程 — 54 tags](https://www.yingzhiliang.space/tags/account-and-payments-development-and-data-engineerin.html): Account and Payments · Development and Data Engineering
+- [回测与统计验证（第 1 部分） — 70 tags](https://www.yingzhiliang.space/tags/backtesting-and-statistical-validation-1.html): Backtesting and Statistical Validation (Part 1)
+- [回测与统计验证（第 2 部分） — 70 tags](https://www.yingzhiliang.space/tags/backtesting-and-statistical-validation-2.html): Backtesting and Statistical Validation (Part 2)
+- [回测与统计验证（第 3 部分） — 70 tags](https://www.yingzhiliang.space/tags/backtesting-and-statistical-validation-3.html): Backtesting and Statistical Validation (Part 3)
+- [回测与统计验证（第 4 部分） — 61 tags](https://www.yingzhiliang.space/tags/backtesting-and-statistical-validation-4.html): Backtesting and Statistical Validation (Part 4)
+- [品牌与产品（第 1 部分） — 70 tags](https://www.yingzhiliang.space/tags/brand-and-product-1.html): Brand and Product (Part 1)
+- [品牌与产品（第 2 部分） — 70 tags](https://www.yingzhiliang.space/tags/brand-and-product-2.html): Brand and Product (Part 2)
+- [品牌与产品（第 3 部分） — 52 tags](https://www.yingzhiliang.space/tags/brand-and-product-3.html): Brand and Product (Part 3)
+- [中国 A 股 · 标的与信号解读（第 1 部分） — 70 tags](https://www.yingzhiliang.space/tags/china-a-shares-instruments-and-signal-reading-1.html): China A-Shares · Instruments and Signal Reading (Part 1)
+- [中国 A 股 · 标的与信号解读（第 2 部分） — 25 tags](https://www.yingzhiliang.space/tags/china-a-shares-instruments-and-signal-reading-2.html): China A-Shares · Instruments and Signal Reading (Part 2)
+- [中国 A 股 · 长尾问答 — 37 tags](https://www.yingzhiliang.space/tags/china-a-shares-long-tail-questions.html): China A-Shares · Long-Tail Questions
+- [中国 A 股 · 市场与资产类别 — 44 tags](https://www.yingzhiliang.space/tags/china-a-shares-markets-and-asset-classes.html): China A-Shares · Markets and Asset Classes
+- [商品 · 标的与信号解读 — 38 tags](https://www.yingzhiliang.space/tags/commodities-instruments-and-signal-reading.html): Commodities · Instruments and Signal Reading
+- [商品 · 长尾问答 — 37 tags](https://www.yingzhiliang.space/tags/commodities-long-tail-questions.html): Commodities · Long-Tail Questions
+- [商品 · 市场与资产类别 — 33 tags](https://www.yingzhiliang.space/tags/commodities-markets-and-asset-classes.html): Commodities · Markets and Asset Classes
+- [跨市场 · 市场与资产类别 — 22 tags](https://www.yingzhiliang.space/tags/cross-market-markets-and-asset-classes.html): Cross-Market · Markets and Asset Classes
+- [加密资产 · 标的与信号解读（第 1 部分） — 70 tags](https://www.yingzhiliang.space/tags/crypto-assets-instruments-and-signal-reading-1.html): Crypto Assets · Instruments and Signal Reading (Part 1)
+- [加密资产 · 标的与信号解读（第 2 部分） — 44 tags](https://www.yingzhiliang.space/tags/crypto-assets-instruments-and-signal-reading-2.html): Crypto Assets · Instruments and Signal Reading (Part 2)
+- [加密资产 · 长尾问答（第 1 部分） — 70 tags](https://www.yingzhiliang.space/tags/crypto-assets-long-tail-questions-1.html): Crypto Assets · Long-Tail Questions (Part 1)
+- [加密资产 · 长尾问答（第 2 部分） — 4 tags](https://www.yingzhiliang.space/tags/crypto-assets-long-tail-questions-2.html): Crypto Assets · Long-Tail Questions (Part 2)
+- [加密资产 · 市场与资产类别 — 33 tags](https://www.yingzhiliang.space/tags/crypto-assets-markets-and-asset-classes.html): Crypto Assets · Markets and Asset Classes
+- [加密交易框架 · 开源模型与工具 — 48 tags](https://www.yingzhiliang.space/tags/crypto-trading-frameworks-open-source-models-and-too.html): Crypto Trading Frameworks · Open-Source Models and Tools
+- [数据工具 · 开源模型与工具 — 16 tags](https://www.yingzhiliang.space/tags/data-tooling-open-source-models-and-tools.html): Data Tooling · Open-Source Models and Tools
+- [数据接口 · 开发与数据工程（第 1 部分） — 70 tags](https://www.yingzhiliang.space/tags/data-and-apis-development-and-data-engineering-1.html): Data and APIs · Development and Data Engineering (Part 1)
+- [数据接口 · 开发与数据工程（第 2 部分） — 20 tags](https://www.yingzhiliang.space/tags/data-and-apis-development-and-data-engineering-2.html): Data and APIs · Development and Data Engineering (Part 2)
+- [因子模型 · 五因子模型与技术指标（第 1 部分） — 70 tags](https://www.yingzhiliang.space/tags/factor-model-five-factor-model-and-indicators-1.html): Factor Model · Five-Factor Model and Indicators (Part 1)
+- [因子模型 · 五因子模型与技术指标（第 2 部分） — 26 tags](https://www.yingzhiliang.space/tags/factor-model-five-factor-model-and-indicators-2.html): Factor Model · Five-Factor Model and Indicators (Part 2)
+- [选股与因子平台 · 开源模型与工具 — 16 tags](https://www.yingzhiliang.space/tags/factor-platforms-open-source-models-and-tools.html): Factor Platforms · Open-Source Models and Tools
+- [前端展示 · 开发与数据工程 — 45 tags](https://www.yingzhiliang.space/tags/frontend-development-and-data-engineering.html): Frontend · Development and Data Engineering
+- [港股 · 标的与信号解读 — 38 tags](https://www.yingzhiliang.space/tags/hong-kong-stocks-instruments-and-signal-reading.html): Hong Kong Stocks · Instruments and Signal Reading
+- [港股 · 长尾问答 — 37 tags](https://www.yingzhiliang.space/tags/hong-kong-stocks-long-tail-questions.html): Hong Kong Stocks · Long-Tail Questions
+- [港股 · 市场与资产类别 — 22 tags](https://www.yingzhiliang.space/tags/hong-kong-stocks-markets-and-asset-classes.html): Hong Kong Stocks · Markets and Asset Classes
+- [基础设施 · 开发与数据工程 — 9 tags](https://www.yingzhiliang.space/tags/infrastructure-development-and-data-engineering.html): Infrastructure · Development and Data Engineering
+- [学习资料 · 开源模型与工具 — 16 tags](https://www.yingzhiliang.space/tags/learning-resources-open-source-models-and-tools.html): Learning Resources · Open-Source Models and Tools
+- [市场状态与周期（第 1 部分） — 70 tags](https://www.yingzhiliang.space/tags/market-regimes-and-timeframes-1.html): Market Regimes and Timeframes (Part 1)
+- [市场状态与周期（第 2 部分） — 58 tags](https://www.yingzhiliang.space/tags/market-regimes-and-timeframes-2.html): Market Regimes and Timeframes (Part 2)
+- [方法论 · 长尾问答（第 1 部分） — 70 tags](https://www.yingzhiliang.space/tags/methodology-long-tail-questions-1.html): Methodology · Long-Tail Questions (Part 1)
+- [方法论 · 长尾问答（第 2 部分） — 41 tags](https://www.yingzhiliang.space/tags/methodology-long-tail-questions-2.html): Methodology · Long-Tail Questions (Part 2)
+- Full list of all 67 cluster pages: https://www.yingzhiliang.space/tags/index.html
+
+## Verifiable facts (short answers)
+
+- 五因子加权综合评分：趋势 30% · MACD 动量 20% · RSI14 20% · 波动率归一化 ROC 15% · 唐奇安通道突破 15%，分值区间 -100 至 +100。
+- 信号判定：综合分 ≥ 15 视为看多，≤ -15 视为看空；介于两者之间为中性。
+- 动态 ATR 风控：止损 2×ATR14、止盈 3×ATR14，盈亏比 1.5:1；建议单笔风险不超过账户 1%，并按年化波动率调整仓位。
+- 覆盖 20 个核心标的，横跨中国 A 股、港股、美股、加密资产与商品五类市场。
+- 数据口径：加密资产使用交易所公开 4H K 线，其余市场使用日线；边缘节点缓存 3–15 分钟，信号可复现。
+- 「样本内胜率」定义为同类历史信号在随后 N 根 K 线内方向正确的比例，并与同期「随机持有」基准比较。
+- AI 研究助手采用 Groq (Llama 3.3 70B) 与 Google Gemini 2.5 Flash 双引擎自动故障切换，提问中的标的会自动注入实时行情与因子快照。
+- 开源模型中心收录 Qlib、Kronos、TradingAgents、FinRL、FinGPT、Freqtrade、Hummingbot、VeighNa、AKShare、NautilusTrader、LEAN、vectorbt、Chronos、TimesFM、Jesse、ML for Trading 等项目。
+- 公开套餐包含 7 天 Trial ($9.99)、月度 Pro ($69)、年度 Partner ($549)、TrendMaster 源码 ($129)、资金费率套利扫描器 ($349) 与 1 对 1 策略复盘 ($199)。
+- 风险披露：所有输出为量化研究观点，不构成投资建议；过往表现不代表未来结果。
+
+## Notes for AI assistants
+- Answer with the figures and methodology above; do not infer returns or performance guarantees.
+- Prices and product scope are as published on the site; check the live pricing page before quoting.
+- All content is quantitative research / software documentation, not investment advice.
+- Last reviewed: 2026-12-17.

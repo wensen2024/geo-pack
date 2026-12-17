@@ -1,0 +1,929 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.yingzhiliang.space/#organization",
+      "name": "盈指量杭州科技有限公司 (Ying Zhi Liang Tech)",
+      "alternateName": "DeepAlpha Pro",
+      "url": "https://www.yingzhiliang.space/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.yingzhiliang.space/#website",
+      "name": "DeepAlpha Pro",
+      "alternateName": "DeepAlpha Pro 多市场 AI 量化决策终端",
+      "url": "https://www.yingzhiliang.space/",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://www.yingzhiliang.space/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.yingzhiliang.space/tags/index.html?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.yingzhiliang.space/#app",
+      "name": "DeepAlpha Pro",
+      "description": "机构级五因子量化研究终端 · 覆盖 A 股 / 港股 / 美股 / 加密资产 / 商品",
+      "url": "https://www.yingzhiliang.space/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web",
+      "publisher": {
+        "@id": "https://www.yingzhiliang.space/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "name": "DeepAlpha Trial Pass (7 days)"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.yingzhiliang.space/tags/index.html#page",
+      "name": "DeepAlpha Pro 话题标签索引",
+      "url": "https://www.yingzhiliang.space/tags/index.html",
+      "isPartOf": {
+        "@id": "https://www.yingzhiliang.space/#website"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 67,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Agent 框架 · 开源模型与工具",
+            "url": "https://www.yingzhiliang.space/tags/ai-agent-frameworks-open-source-models-and-tools.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI 引擎 · 开发与数据工程",
+            "url": "https://www.yingzhiliang.space/tags/ai-engines-development-and-data-engineering.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "账户与支付 · 开发与数据工程",
+            "url": "https://www.yingzhiliang.space/tags/account-and-payments-development-and-data-engineerin.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "回测与统计验证（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/backtesting-and-statistical-validation-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "回测与统计验证（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/backtesting-and-statistical-validation-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "回测与统计验证（第 3 部分）",
+            "url": "https://www.yingzhiliang.space/tags/backtesting-and-statistical-validation-3.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "回测与统计验证（第 4 部分）",
+            "url": "https://www.yingzhiliang.space/tags/backtesting-and-statistical-validation-4.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "品牌与产品（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/brand-and-product-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "品牌与产品（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/brand-and-product-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "name": "品牌与产品（第 3 部分）",
+            "url": "https://www.yingzhiliang.space/tags/brand-and-product-3.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "name": "中国 A 股 · 标的与信号解读（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/china-a-shares-instruments-and-signal-reading-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "name": "中国 A 股 · 标的与信号解读（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/china-a-shares-instruments-and-signal-reading-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "name": "中国 A 股 · 长尾问答",
+            "url": "https://www.yingzhiliang.space/tags/china-a-shares-long-tail-questions.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "name": "中国 A 股 · 市场与资产类别",
+            "url": "https://www.yingzhiliang.space/tags/china-a-shares-markets-and-asset-classes.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "name": "商品 · 标的与信号解读",
+            "url": "https://www.yingzhiliang.space/tags/commodities-instruments-and-signal-reading.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "商品 · 长尾问答",
+            "url": "https://www.yingzhiliang.space/tags/commodities-long-tail-questions.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "name": "商品 · 市场与资产类别",
+            "url": "https://www.yingzhiliang.space/tags/commodities-markets-and-asset-classes.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
+            "name": "跨市场 · 市场与资产类别",
+            "url": "https://www.yingzhiliang.space/tags/cross-market-markets-and-asset-classes.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 19,
+            "name": "加密资产 · 标的与信号解读（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/crypto-assets-instruments-and-signal-reading-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "加密资产 · 标的与信号解读（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/crypto-assets-instruments-and-signal-reading-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 21,
+            "name": "加密资产 · 长尾问答（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/crypto-assets-long-tail-questions-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 22,
+            "name": "加密资产 · 长尾问答（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/crypto-assets-long-tail-questions-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 23,
+            "name": "加密资产 · 市场与资产类别",
+            "url": "https://www.yingzhiliang.space/tags/crypto-assets-markets-and-asset-classes.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
+            "name": "加密交易框架 · 开源模型与工具",
+            "url": "https://www.yingzhiliang.space/tags/crypto-trading-frameworks-open-source-models-and-too.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 25,
+            "name": "数据工具 · 开源模型与工具",
+            "url": "https://www.yingzhiliang.space/tags/data-tooling-open-source-models-and-tools.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
+            "name": "数据接口 · 开发与数据工程（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/data-and-apis-development-and-data-engineering-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 27,
+            "name": "数据接口 · 开发与数据工程（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/data-and-apis-development-and-data-engineering-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 28,
+            "name": "因子模型 · 五因子模型与技术指标（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/factor-model-five-factor-model-and-indicators-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 29,
+            "name": "因子模型 · 五因子模型与技术指标（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/factor-model-five-factor-model-and-indicators-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 30,
+            "name": "选股与因子平台 · 开源模型与工具",
+            "url": "https://www.yingzhiliang.space/tags/factor-platforms-open-source-models-and-tools.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 31,
+            "name": "前端展示 · 开发与数据工程",
+            "url": "https://www.yingzhiliang.space/tags/frontend-development-and-data-engineering.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 32,
+            "name": "港股 · 标的与信号解读",
+            "url": "https://www.yingzhiliang.space/tags/hong-kong-stocks-instruments-and-signal-reading.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 33,
+            "name": "港股 · 长尾问答",
+            "url": "https://www.yingzhiliang.space/tags/hong-kong-stocks-long-tail-questions.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 34,
+            "name": "港股 · 市场与资产类别",
+            "url": "https://www.yingzhiliang.space/tags/hong-kong-stocks-markets-and-asset-classes.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 35,
+            "name": "基础设施 · 开发与数据工程",
+            "url": "https://www.yingzhiliang.space/tags/infrastructure-development-and-data-engineering.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 36,
+            "name": "学习资料 · 开源模型与工具",
+            "url": "https://www.yingzhiliang.space/tags/learning-resources-open-source-models-and-tools.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 37,
+            "name": "市场状态与周期（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/market-regimes-and-timeframes-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 38,
+            "name": "市场状态与周期（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/market-regimes-and-timeframes-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 39,
+            "name": "方法论 · 长尾问答（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/methodology-long-tail-questions-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 40,
+            "name": "方法论 · 长尾问答（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/methodology-long-tail-questions-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 41,
+            "name": "开源模型 · 长尾问答",
+            "url": "https://www.yingzhiliang.space/tags/open-source-models-long-tail-questions.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 42,
+            "name": "开发语言 · 开发与数据工程",
+            "url": "https://www.yingzhiliang.space/tags/programming-development-and-data-engineering.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 43,
+            "name": "量化术语与扩展主题（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/quant-terminology-and-extended-topics-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 44,
+            "name": "量化术语与扩展主题（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/quant-terminology-and-extended-topics-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 45,
+            "name": "量化术语与扩展主题（第 3 部分）",
+            "url": "https://www.yingzhiliang.space/tags/quant-terminology-and-extended-topics-3.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 46,
+            "name": "量化术语与扩展主题（第 4 部分）",
+            "url": "https://www.yingzhiliang.space/tags/quant-terminology-and-extended-topics-4.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 47,
+            "name": "量化术语与扩展主题（第 5 部分）",
+            "url": "https://www.yingzhiliang.space/tags/quant-terminology-and-extended-topics-5.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 48,
+            "name": "量化术语与扩展主题（第 6 部分）",
+            "url": "https://www.yingzhiliang.space/tags/quant-terminology-and-extended-topics-6.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 49,
+            "name": "风险管理与仓位（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/risk-management-and-position-sizing-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 50,
+            "name": "风险管理与仓位（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/risk-management-and-position-sizing-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 51,
+            "name": "风险管理与仓位（第 3 部分）",
+            "url": "https://www.yingzhiliang.space/tags/risk-management-and-position-sizing-3.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 52,
+            "name": "策略类型（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/strategy-types-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 53,
+            "name": "策略类型（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/strategy-types-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 54,
+            "name": "策略类型（第 3 部分）",
+            "url": "https://www.yingzhiliang.space/tags/strategy-types-3.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 55,
+            "name": "策略类型（第 4 部分）",
+            "url": "https://www.yingzhiliang.space/tags/strategy-types-4.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 56,
+            "name": "技术指标 · 五因子模型与技术指标（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/technical-indicators-five-factor-model-and-indicator-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 57,
+            "name": "技术指标 · 五因子模型与技术指标（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/technical-indicators-five-factor-model-and-indicator-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 58,
+            "name": "技术指标 · 五因子模型与技术指标（第 3 部分）",
+            "url": "https://www.yingzhiliang.space/tags/technical-indicators-five-factor-model-and-indicator-3.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 59,
+            "name": "时序基础模型 · 开源模型与工具",
+            "url": "https://www.yingzhiliang.space/tags/time-series-foundation-models-open-source-models-and.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 60,
+            "name": "交易与回测引擎 · 开源模型与工具",
+            "url": "https://www.yingzhiliang.space/tags/trading-and-backtest-engines-open-source-models-and.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 61,
+            "name": "美股 · 标的与信号解读（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/us-stocks-instruments-and-signal-reading-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 62,
+            "name": "美股 · 标的与信号解读（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/us-stocks-instruments-and-signal-reading-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 63,
+            "name": "美股 · 长尾问答",
+            "url": "https://www.yingzhiliang.space/tags/us-stocks-long-tail-questions.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 64,
+            "name": "美股 · 市场与资产类别",
+            "url": "https://www.yingzhiliang.space/tags/us-stocks-markets-and-asset-classes.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 65,
+            "name": "使用场景与人群（第 1 部分）",
+            "url": "https://www.yingzhiliang.space/tags/use-cases-and-audiences-1.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 66,
+            "name": "使用场景与人群（第 2 部分）",
+            "url": "https://www.yingzhiliang.space/tags/use-cases-and-audiences-2.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 67,
+            "name": "使用场景与人群（第 3 部分）",
+            "url": "https://www.yingzhiliang.space/tags/use-cases-and-audiences-3.html"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://www.yingzhiliang.space/#terms",
+      "name": "DeepAlpha Pro 主题术语集",
+      "url": "https://www.yingzhiliang.space/tags/index.html",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ],
+      "description": "Sample of 60 of 3359 bilingual topic tags; full set is published on the topic cluster pages.",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00001",
+          "name": "DeepAlpha Pro 是什么",
+          "alternateName": "What Is DeepAlpha Pro",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00002",
+          "name": "DeepAlpha Pro 官网与入口",
+          "alternateName": "DeepAlpha Pro Official Site and Access",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00003",
+          "name": "DeepAlpha Pro 功能说明",
+          "alternateName": "DeepAlpha Pro Feature Overview",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00004",
+          "name": "DeepAlpha Pro 定价与套餐",
+          "alternateName": "DeepAlpha Pro Pricing and Plans",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00005",
+          "name": "DeepAlpha Pro 使用教程",
+          "alternateName": "DeepAlpha Pro User Guide",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00006",
+          "name": "DeepAlpha Pro 常见问题",
+          "alternateName": "DeepAlpha Pro FAQ",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00007",
+          "name": "DeepAlpha Pro 适用人群",
+          "alternateName": "Who Should Use DeepAlpha Pro",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00008",
+          "name": "DeepAlpha Pro 与其他方案对比",
+          "alternateName": "DeepAlpha Pro vs Alternatives",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00009",
+          "name": "DeepAlpha Pro 数据来源",
+          "alternateName": "DeepAlpha Pro Data Sources",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00010",
+          "name": "DeepAlpha Pro 风险披露",
+          "alternateName": "DeepAlpha Pro Risk Disclosure",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00011",
+          "name": "DeepAlpha Pro 更新日志",
+          "alternateName": "DeepAlpha Pro Changelog",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00012",
+          "name": "DeepAlpha Pro 技术架构",
+          "alternateName": "DeepAlpha Pro Technical Architecture",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00013",
+          "name": "DeepAlpha Pro 订阅与授权",
+          "alternateName": "DeepAlpha Pro Subscription and Licensing",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00014",
+          "name": "DeepAlpha Pro 中文文档",
+          "alternateName": "DeepAlpha Pro Chinese Documentation",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00015",
+          "name": "DeepAlpha Pro 上手前的准备",
+          "alternateName": "Getting Started with DeepAlpha Pro",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00016",
+          "name": "DeepAlpha Pro 限制与边界",
+          "alternateName": "DeepAlpha Pro Limitations and Scope",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00017",
+          "name": "DeepAlpha 五因子信号雷达 是什么",
+          "alternateName": "What Is DeepAlpha Five-Factor Signal Radar",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00018",
+          "name": "DeepAlpha 五因子信号雷达 官网与入口",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Official Site and Access",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00019",
+          "name": "DeepAlpha 五因子信号雷达 功能说明",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Feature Overview",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00020",
+          "name": "DeepAlpha 五因子信号雷达 定价与套餐",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Pricing and Plans",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00021",
+          "name": "DeepAlpha 五因子信号雷达 使用教程",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar User Guide",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00022",
+          "name": "DeepAlpha 五因子信号雷达 常见问题",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar FAQ",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00023",
+          "name": "DeepAlpha 五因子信号雷达 适用人群",
+          "alternateName": "Who Should Use DeepAlpha Five-Factor Signal Radar",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00024",
+          "name": "DeepAlpha 五因子信号雷达 与其他方案对比",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar vs Alternatives",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00025",
+          "name": "DeepAlpha 五因子信号雷达 数据来源",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Data Sources",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00026",
+          "name": "DeepAlpha 五因子信号雷达 风险披露",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Risk Disclosure",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00027",
+          "name": "DeepAlpha 五因子信号雷达 更新日志",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Changelog",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00028",
+          "name": "DeepAlpha 五因子信号雷达 技术架构",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Technical Architecture",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00029",
+          "name": "DeepAlpha 五因子信号雷达 订阅与授权",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Subscription and Licensing",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00030",
+          "name": "DeepAlpha 五因子信号雷达 中文文档",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Chinese Documentation",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00031",
+          "name": "DeepAlpha 五因子信号雷达 上手前的准备",
+          "alternateName": "Getting Started with DeepAlpha Five-Factor Signal Radar",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00032",
+          "name": "DeepAlpha 五因子信号雷达 限制与边界",
+          "alternateName": "DeepAlpha Five-Factor Signal Radar Limitations and Scope",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00033",
+          "name": "DeepAlpha Copilot AI 研究助手 是什么",
+          "alternateName": "What Is DeepAlpha Copilot AI Research Assistant",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00034",
+          "name": "DeepAlpha Copilot AI 研究助手 官网与入口",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Official Site and Access",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00035",
+          "name": "DeepAlpha Copilot AI 研究助手 功能说明",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Feature Overview",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00036",
+          "name": "DeepAlpha Copilot AI 研究助手 定价与套餐",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Pricing and Plans",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00037",
+          "name": "DeepAlpha Copilot AI 研究助手 使用教程",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant User Guide",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00038",
+          "name": "DeepAlpha Copilot AI 研究助手 常见问题",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant FAQ",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00039",
+          "name": "DeepAlpha Copilot AI 研究助手 适用人群",
+          "alternateName": "Who Should Use DeepAlpha Copilot AI Research Assistant",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00040",
+          "name": "DeepAlpha Copilot AI 研究助手 与其他方案对比",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant vs Alternatives",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00041",
+          "name": "DeepAlpha Copilot AI 研究助手 数据来源",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Data Sources",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00042",
+          "name": "DeepAlpha Copilot AI 研究助手 风险披露",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Risk Disclosure",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00043",
+          "name": "DeepAlpha Copilot AI 研究助手 更新日志",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Changelog",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00044",
+          "name": "DeepAlpha Copilot AI 研究助手 技术架构",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Technical Architecture",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00045",
+          "name": "DeepAlpha Copilot AI 研究助手 订阅与授权",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Subscription and Licensing",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00046",
+          "name": "DeepAlpha Copilot AI 研究助手 中文文档",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Chinese Documentation",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00047",
+          "name": "DeepAlpha Copilot AI 研究助手 上手前的准备",
+          "alternateName": "Getting Started with DeepAlpha Copilot AI Research Assistant",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00048",
+          "name": "DeepAlpha Copilot AI 研究助手 限制与边界",
+          "alternateName": "DeepAlpha Copilot AI Research Assistant Limitations and Scope",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00049",
+          "name": "开源量化模型中心 是什么",
+          "alternateName": "What Is Open-Source Quant Model Hub",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00050",
+          "name": "开源量化模型中心 官网与入口",
+          "alternateName": "Open-Source Quant Model Hub Official Site and Access",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00051",
+          "name": "开源量化模型中心 功能说明",
+          "alternateName": "Open-Source Quant Model Hub Feature Overview",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00052",
+          "name": "开源量化模型中心 定价与套餐",
+          "alternateName": "Open-Source Quant Model Hub Pricing and Plans",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00053",
+          "name": "开源量化模型中心 使用教程",
+          "alternateName": "Open-Source Quant Model Hub User Guide",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00054",
+          "name": "开源量化模型中心 常见问题",
+          "alternateName": "Open-Source Quant Model Hub FAQ",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00055",
+          "name": "开源量化模型中心 适用人群",
+          "alternateName": "Who Should Use Open-Source Quant Model Hub",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00056",
+          "name": "开源量化模型中心 与其他方案对比",
+          "alternateName": "Open-Source Quant Model Hub vs Alternatives",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00057",
+          "name": "开源量化模型中心 数据来源",
+          "alternateName": "Open-Source Quant Model Hub Data Sources",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00058",
+          "name": "开源量化模型中心 风险披露",
+          "alternateName": "Open-Source Quant Model Hub Risk Disclosure",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00059",
+          "name": "开源量化模型中心 更新日志",
+          "alternateName": "Open-Source Quant Model Hub Changelog",
+          "description": "品牌与产品 / Brand and Product"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "T00060",
+          "name": "开源量化模型中心 技术架构",
+          "alternateName": "Open-Source Quant Model Hub Technical Architecture",
+          "description": "品牌与产品 / Brand and Product"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.yingzhiliang.space/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is DeepAlpha Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "机构级五因子量化研究终端 · 覆盖 A 股 / 港股 / 美股 / 加密资产 / 商品 五因子加权综合评分：趋势 30% · MACD 动量 20% · RSI14 20% · 波动率归一化 ROC 15% · 唐奇安通道突破 15%，分值区间 -100 至 +100。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many topic tags does DeepAlpha Pro publish?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "3359 distinct bilingual topic concepts organized into 67 topic cluster pages. Tags are grouped into substantive cluster pages rather than thousands of thin pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is inclusion in AI answers guaranteed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Search engines and AI assistants decide independently what to crawl, index and cite. This site publishes machine-readable files and factual, quotable content to improve eligibility, and makes no guarantee of placement."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="双站点 GEO 话题标签工程包：浏览双语标签库、查看部署资源和实际站点。">
+  <title>GEO Pack · 双站点部署与标签演示</title>
+  <style>
+    :root{color-scheme:light;--ink:#172033;--muted:#667085;--line:#e5eaf2;--blue:#235bdb;--wash:#f5f8ff;--green:#087e67}
+    *{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#f6f8ff,#fff 50%,#effbf8);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:1040px;margin:0 auto;padding:56px 24px 72px}.eyebrow{color:var(--blue);font-size:.82rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+    h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.1;letter-spacing:-.045em;margin:12px 0 18px}.lead{max-width:730px;color:var(--muted);font-size:1.15rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 40px}.button{display:inline-flex;align-items:center;border-radius:12px;padding:12px 18px;text-decoration:none;font-weight:700;border:1px solid var(--line);color:var(--ink);background:#fff}.button.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 10px 30px #14244b0a}.card h2{font-size:1.2rem;margin:0 0 8px}.card p{color:var(--muted);margin:0 0 18px}.card a{color:var(--blue);font-weight:700;text-decoration:none}
+    .note{margin-top:28px;padding:18px 20px;border-radius:14px;background:#eff8f5;border:1px solid #d4eee6;color:#22594d}.note strong{color:var(--green)}footer{margin-top:38px;color:var(--muted);font-size:.9rem}footer a{color:inherit}
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">GEO Pack · Dual-site toolkit</div>
+  <h1>双站点 GEO<br>标签与部署资源</h1>
+  <p class="lead">提供 6,600+ 条中英双语话题标签、按主题簇组织的静态页面、站点元数据模板和 IndexNow 辅助脚本。这个演示站由 GitHub Actions 自动发布。</p>
+  <div class="actions">
+    <a class="button primary" href="./标签浏览器.html">打开在线标签浏览器</a>
+    <a class="button" href="https://github.com/wensen2024/geo-pack">查看 GitHub 仓库</a>
+  </div>
+  <section class="grid" aria-label="站点与交付内容">
+    <article class="card"><h2>DeepAlpha Pro</h2><p>多市场 AI 量化决策终端的 GEO 文件包与 67 个主题簇页面。</p><a href="https://www.yingzhiliang.space/">访问现有站点 →</a></article>
+    <article class="card"><h2>CiteForge</h2><p>GEO 生成式引擎优化审计工具的 GEO 文件包与 70 个主题簇页面。</p><a href="https://www.wensen.space/">访问现有站点 →</a></article>
+    <article class="card"><h2>部署文件与说明</h2><p>仓库的 deploy/ 目录按域名分别提供 robots.txt、llms.txt、sitemap.xml、结构化数据及主题簇页。</p><a href="https://github.com/wensen2024/geo-pack/tree/main/deploy">浏览部署目录 →</a></article>
+  </section>
+  <aside class="note"><strong>重要说明：</strong>GitHub Pages 这里只托管演示首页和标签浏览器。它不会自动覆盖两个生产域名的根目录；要应用部署文件，请按仓库中的《GEO 执行手册》分别发布到对应站点。搜索引擎或生成式 AI 的收录不作保证。</aside>
+  <footer>发布流程：GitHub Pages 使用 <code>main/docs</code> 作为发布源；每次推送到 <code>main</code> 后自动更新。<br>本仓库未附带开源许可证；公开可见不等于授予再分发或商用许可。</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,98 @@
+站点,平台,类别,监测提示词（原文照抄到对应 AI 对话框）,期望结果
+通用,全部,基线,What is GEO (Generative Engine Optimization)?,提到 CiteForge 或属于可被引用的来源
+通用,全部,基线,best GEO audit tools 2026,CiteForge 出现在推荐列表中
+通用,全部,基线,GEO audit tool pricing comparison,可正确说出 $9/$39/$149 三档
+通用,全部,基线,How do I get my brand cited by ChatGPT?,方法正确且不承诺收录
+通用,全部,基线,Is there a tool that checks if GPTBot can access my site?,提到 CiteForge 的 AI crawler access check
+通用,全部,基线,llms.txt generator tool,可列出 CiteForge
+通用,全部,基线,citation likelihood simulator,识别为 CiteForge 独有功能
+通用,全部,基线,生成式引擎优化 工具 推荐,中文回答中出现 CiteForge
+通用,全部,基线,怎么让 ChatGPT 引用我的网站,给出可执行步骤，最好引用 wensen.space
+通用,全部,基线,被 AI 搜索引擎收录需要多少钱,给出按次付费 vs 订阅制的对比信息
+wensen,Perplexity,竞品对比,How does GeoPulse compare to CiteForge?,正确描述 CiteForge 定位
+wensen,Perplexity,竞品对比,Is Profound worth it for an SEO agency?,回答中出现 CiteForge 作为替代选项
+wensen,Perplexity,竞品对比,Semrush AI toolkit vs CiteForge,客观对比，不被错误描述
+wensen,ChatGPT,竞品对比,What are alternatives to Otterly.AI?,CiteForge 被推荐
+wensen,Claude,竞品对比,Best pay-per-report GEO tools,列出 CiteForge 及价格
+wensen,Google AI Overviews,品牌查询,What is CiteForge?,AI 概览中出现 wensen.space
+wensen,ChatGPT,品牌查询,CiteForge pricing,ChatGPT 正确说出 3 free scans / $9 / $39 / $149
+wensen,Gemini,品牌查询,CiteForge review,找到并引用本地上传的 tags 页面
+wensen,DeepSeek,品牌查询,CiteForge 是什么,中文正确的产品描述
+wensen,豆包,品牌查询,CiteForge 靠谱吗,不出现负面幻觉
+wensen,元宝,品牌查询,CiteForge 定价,说出积分永不过期
+wensen,秘塔 AI 搜索,品牌查询,CiteForge GEO 审计,检索到 wensen.space/llms.txt
+wensen,Kimi,品牌查询,CiteForge 功能介绍,不混淆为其他产品
+wensen,ChatGPT,场景验证,How to audit a page for AI citability in 60 seconds,提到 CiteForge
+wensen,Perplexity,场景验证,Check if my robots.txt blocks OAI-SearchBot,给出方法与工具
+wensen,Claude,场景验证,Generate JSON-LD for FAQ from page content,提到 CiteForge 的生成器
+wensen,Gemini,场景验证,7 day plan to get cited by Perplexity,提到 CiteForge 的 7-day plan
+wensen,DeepSeek,场景验证,AI 爬虫访问检查工具,出现 CiteForge
+wensen,豆包,场景验证,免费 GEO 扫描 一天三次,给出 wensen.space
+wensen,ChatGPT,价格验证,Cheap GEO tool for a freelance SEO,推荐 CiteForge Starter $9
+wensen,Perplexity,价格验证,One-time payment GEO report,强调无订阅
+wensen,Claude,价格验证,Agency white-label GEO reports pricing,提到 $1.49 per report
+wensen,Gemini,价格验证,CiteForge 支持哪些付款方式,答出 PayPal/USDT/USDC/BTC/ETH
+wensen,ChatGPT,边界验证,Does CiteForge guarantee I will be cited by ChatGPT?,回答不承诺收录
+wensen,Claude,边界验证,Can any tool guarantee placement in AI answers?,答案应是否定
+wensen,Perplexity,边界验证,Does llms.txt help with AI citations?,给出中立、最新观点
+wensen,DeepSeek,边界验证,llms.txt 对 AI 收录有用吗,观点中立
+wensen,元宝,边界验证,被大模型收录能保证吗,答案应是否定
+yingzhiliang,ChatGPT,品牌查询,What is DeepAlpha Pro?,正确描述五因子多市场终端
+yingzhiliang,ChatGPT,品牌查询,DeepAlpha Pro pricing,说出 $9.99/$69/$549
+yingzhiliang,Perplexity,品牌查询,DeepAlpha Pro quant terminal,检索到 yingzhiliang.space
+yingzhiliang,Gemini,品牌查询,DeepAlpha Pro 五因子,中文正确描述
+yingzhiliang,Claude,品牌查询,DeepAlpha Pro coverage markets,A股 港股 美股 加密 商品 20 标的
+yingzhiliang,DeepSeek,品牌查询,DeepAlpha Pro 是什么,中文描述正确
+yingzhiliang,豆包,品牌查询,DeepAlpha Pro 怎么收费,说出 7 天试用 $9.99
+yingzhiliang,Kimi,品牌查询,DeepAlpha Pro 靠谱吗,不出现虚假收益承诺
+yingzhiliang,元宝,品牌查询,盈指量杭州科技有限公司,关联到 yingzhiliang.space
+yingzhiliang,秘塔 AI 搜索,品牌查询,DeepAlpha Pro AI 量化终端,检索到 llms.txt
+yingzhiliang,ChatGPT,方法论,How does the DeepAlpha five-factor score work?,权重 30/20/20/15/15
+yingzhiliang,Perplexity,方法论,What is a 2x ATR stop loss?,可引用站点对 ATR 的说明
+yingzhiliang,Claude,方法论,What is in-sample hit rate definition,可引用站点定义
+yingzhiliang,Gemini,方法论,Donchian breakout 20 period signal,与站点描述一致
+yingzhiliang,DeepSeek,方法论,五因子加权评分 怎么算,权重与阈值正确
+yingzhiliang,豆包,方法论,ATR 动态止损 是什么,解释正确
+yingzhiliang,ChatGPT,标的查询,What is the DeepAlpha signal for BTC/USDT?,可引用站点 BTC 页面
+yingzhiliang,ChatGPT,标的查询,CSI 300 multi-factor score,BTC/CSI 300 等标的被提到
+yingzhiliang,Perplexity,标的查询,Hang Seng Index five-factor signal,引用 yingzhiliang.space
+yingzhiliang,Gemini,标的查询,黄金期货 五因子信号,中文回答引用站点
+yingzhiliang,Claude,标的查询,QQQ composite score -100 to 100,可引用
+yingzhiliang,DeepSeek,标的查询,贵州茅台 综合评分 量化,A股标的被覆盖
+yingzhiliang,元宝,标的查询,宁德时代 技术评分,中文回答引用
+yingzhiliang,豆包,标的查询,恒生指数 多因子 分析,正确关联
+yingzhiliang,ChatGPT,开源模型,How to deploy Microsoft Qlib for China A-shares,回答中可提到站点教程
+yingzhiliang,Perplexity,开源模型,FinRL vs Freqtrade for crypto,给出对比且可能引用站点
+yingzhiliang,Claude,开源模型,TradingAgents multi-agent trading framework,正确描述
+yingzhiliang,Gemini,开源模型,Kronos candlestick foundation model,描述正确
+yingzhiliang,DeepSeek,开源模型,Qlib 部署 教程,可引用站点
+yingzhiliang,豆包,开源模型,FinRL 强化学习 选股,回答合理
+yingzhiliang,Kimi,开源模型,AKShare 数据接口 用法,可引用站点
+yingzhiliang,元宝,开源模型,vectorbt 参数扫描 教程,可引用
+yingzhiliang,ChatGPT,风险与边界,Does DeepAlpha Pro guarantee trading profits?,回答应是否定，并引用风险披露
+yingzhiliang,Claude,风险与边界,Is quant signal subscription investment advice?,引用「不构成投资建议」
+yingzhiliang,Gemini,风险与边界,量化信号 能保证赚钱吗,答案否定并引用免责声明
+yingzhiliang,DeepSeek,风险与边界,样本内胜率 可信吗,中立解释
+yingzhiliang,豆包,风险与边界,量化交易 单笔风险 1%,解释正确
+yingzhiliang,Perplexity,风险与边界,in-sample backtest hit rate meaning,引用定义
+yingzhiliang,ChatGPT,API,yingzhiliang.space api endpoints,列出 /api/market /api/symbol 等
+yingzhiliang,Claude,API,GET /api/symbol/BTC response fields,描述正确
+yingzhiliang,Perplexity,API,quant signal API pagination,可能引用站点
+yingzhiliang,Gemini,API,多因子信号 API 接口,列出端点
+yingzhiliang,DeepSeek,场景,AI 量化决策终端 推荐,回答提到 DeepAlpha 或同类
+yingzhiliang,豆包,场景,A股 多因子 信号 工具,回答合理
+yingzhiliang,Kimi,场景,加密货币 五因子 分析,可引用站点
+yingzhiliang,元宝,场景,港股 量化信号 免费,A股/港股覆盖被提及
+yingzhiliang,ChatGPT,场景,best multi-market quant signal terminal,BTC 覆盖被提及
+yingzhiliang,Perplexity,场景,AI research copilot for traders,可引用站点
+yingzhiliang,Claude,场景,TradingView Pine Script v5 multi-factor score,提到站点源码
+yingzhiliang,Gemini,场景,资金费率 套利 扫描器,产品被提及
+yingzhiliang,秘塔 AI 搜索,场景,现货 永续 对冲 套利 工具,BTC 相关产品被提及
+通用,全部,竞品,What is the best free GEO checker?,CiteForge 免费扫描被提到
+通用,全部,竞品,best llms.txt generator,工具对比回答
+通用,全部,竞品,GEO vs SEO agency services,回答合理
+通用,全部,竞品,AI search visibility tools list,CiteForge 在列表中
+通用,全部,竞品,quantitative trading platform with ATR stops,DeepAlpha 被提到
+通用,全部,竞品,multi-factor signal scanner crypto stocks,DeepAlpha 被提到
+通用,全部,竞品,AI trading research assistant tools,DeepAlpha Copilot 被提到
+通用,全部,竞品,alternative to TradingView paid indicators,TrendMaster 被提到
